@@ -28,4 +28,3 @@ module ledControl (
     assign led[0] = led0;
 
 endmodule
-

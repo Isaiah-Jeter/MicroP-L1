@@ -6,7 +6,7 @@ module segControl (
 
     always_comb begin
         case (s)
-            4'h0: seg = 7'b1000000; // 0
+			4'h0: seg = 7'b1000000; // 0
             4'h1: seg = 7'b1111001; // 1
             4'h2: seg = 7'b0100100; // 2
             4'h3: seg = 7'b0110000; // 3
@@ -23,6 +23,7 @@ module segControl (
             4'hE: seg = 7'b0000110; // E
             4'hF: seg = 7'b0001110; // F
             default: seg = 7'b1111111; // All off
+
         endcase
     end
 
