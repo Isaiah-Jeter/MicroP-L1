@@ -1,5 +1,11 @@
+/**
+Author: Isaiah Jeter
+Contact Info: ijeter@g.hmc.edu
+Last Updated: 09/02/25
+Summary: Control module for logic LEDs 
+*/
 module ledControl (
-    input logic [3:0] s,      // 4 DIP switches [3:0]
+    input logic [3:0] switches,      // 4 DIP switches [3:0]
     output logic [2:0] led       // 3 LED outputs [2:0]
 );
 	logic int_osc;
@@ -20,8 +26,8 @@ module ledControl (
     // LED control logic
     logic led0, led1;
    
-    assign led0 = s[1] ^ s[0];
-    assign led1 = s[3] & s[2];
+    assign led0 = switches[1] ^ switches[0];
+    assign led1 = switches[3] & switches[2];
 
     assign led[2] = toggle;
     assign led[1] = led1;
